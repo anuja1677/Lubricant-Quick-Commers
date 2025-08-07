@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186464940098",
+    "project_id": "quick-commers",
+    "storage_bucket": "quick-commers.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186464940098:android:9ca61ae5056c8fc99a7ddb",
+        "android_client_info": {
+          "package_name": "com.example.quickcommers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs38KZm_ogCKaGC7GJQcV3ajR_Af1mBEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
